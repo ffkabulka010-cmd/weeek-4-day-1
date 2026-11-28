@@ -1,0 +1,987 @@
+ * {
+     margin: 0;
+ }
+
+ body {
+     margin: 0;
+     font-family: Inter, Arial, sans-serif;
+     background: white;
+ }
+
+ .salom1 {
+     padding: 10px 0;
+     border-bottom: 1px solid black;
+ }
+
+ .salom2 {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+ }
+
+ .salom3 {
+     display: flex;
+     gap: 26px;
+ }
+
+ .salom4 {
+     margin: 0;
+     font-size: 11px;
+     font-weight: 600;
+     color: black;
+ }
+
+ .salom5 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom6 {
+     display: flex;
+     align-items: center;
+     gap: 24px;
+ }
+
+ .salom7 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom8 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom9 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom10 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom11 {
+     margin: 0;
+     font-size: 11px;
+     color: grey;
+ }
+
+ .salom12 {
+     margin: 0;
+     font-size: 11px;
+     font-weight: 700;
+     color: black;
+ }
+
+ .salom13 {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+     padding: 18px 0;
+ }
+
+ .salom14 {
+     width: 190px;
+     height: 50px;
+ }
+
+ .salom15 {
+     display: flex;
+     align-items: center;
+     gap: 32px;
+ }
+
+ .salom16 {
+     margin: 0;
+     font-size: 12px;
+     font-weight: 700;
+     text-transform: uppercase;
+     color: black;
+ }
+
+ .salom17 {
+     margin: 0;
+     font-size: 12px;
+     font-weight: 700;
+     text-transform: uppercase;
+     color: black;
+ }
+
+ .salom18 {
+     margin: 0;
+     font-size: 12px;
+     font-weight: 700;
+     text-transform: uppercase;
+     color: black;
+ }
+
+ .salom19 {
+     padding: 14px 22px;
+     border: 0;
+     background: black;
+     color: white;
+     font-size: 12px;
+     font-weight: 700;
+     text-transform: uppercase;
+     cursor: pointer;
+ }
+
+ .salom20 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+     padding: 50px 0 60px;
+ }
+
+ .salom21 {
+     margin: 0 0 26px;
+     font-size: 56px;
+     font-weight: 800;
+     line-height: 1.1;
+     color: black;
+ }
+
+ .salom22 {
+     margin: 0 0 50px;
+     font-size: 13px;
+     color: black;
+ }
+
+ .salom23 {
+     height: 374px;
+     margin-bottom: 26px;
+     background: url("./photo\ \(4\).png") center / cover no-repeat;
+ }
+
+ .salom24 {
+     margin: 0 0 8px;
+     font-size: 16px;
+     font-weight: 700;
+     color: black;
+ }
+
+ .salom25 {
+     margin: 0;
+     font-size: 12px;
+     color: grey;
+ }
+
+ .salom26 {
+     padding: 70px 0 80px;
+     background: black;
+ }
+
+ .salom27 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+ }
+
+ .salom28 {
+     margin: 0 0 50px;
+     font-size: 36px;
+     font-weight: 700;
+     color: white;
+ }
+
+ .salom29 {
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     gap: 30px;
+ }
+
+ .salom30 {
+     min-width: 0;
+ }
+
+ .salom31 {
+     margin: 0 0 8px;
+     font-size: 40px;
+     font-weight: 800;
+     color: white;
+ }
+
+ .salom32 {
+     margin: 0 0 14px;
+     font-size: 16px;
+     font-weight: 700;
+     color: white;
+ }
+
+ .salom33 {
+     margin: 0;
+     font-size: 12px;
+     line-height: 1.6;
+     color: grey;
+ }
+
+ .salom34 {
+     min-width: 0;
+ }
+
+ .salom35 {
+     margin: 0 0 8px;
+     font-size: 40px;
+     font-weight: 800;
+     color: white;
+ }
+
+ .salom36 {
+     margin: 0 0 14px;
+     font-size: 16px;
+     font-weight: 700;
+     color: white;
+ }
+
+ .salom37 {
+     margin: 0;
+     font-size: 12px;
+     line-height: 1.6;
+     color: grey;
+ }
+
+ .salom38 {
+     min-width: 0;
+ }
+
+ .salom39 {
+     margin: 0 0 8px;
+     font-size: 40px;
+     font-weight: 800;
+     color: white;
+ }
+
+ .salom40 {
+     margin: 0 0 14px;
+     font-size: 16px;
+     font-weight: 700;
+     color: white;
+ }
+
+ .salom41 {
+     margin: 0;
+     font-size: 12px;
+     line-height: 1.6;
+     color: grey;
+ }
+
+ .salom42 {
+     min-width: 0;
+ }
+
+ .salom43 {
+     margin: 0 0 8px;
+     font-size: 40px;
+     font-weight: 800;
+     color: white;
+ }
+
+ .salom44 {
+     margin: 0 0 14px;
+     font-size: 16px;
+     font-weight: 700;
+     color: white;
+ }
+
+ .salom45 {
+     margin: 0;
+     font-size: 12px;
+     line-height: 1.6;
+     color: grey;
+ }
+
+ .salom46 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+     padding: 60px 0 40px;
+ }
+
+ .salom47 {
+     display: flex;
+     align-items: center;
+     gap: 18px;
+     margin-bottom: 14px;
+ }
+
+ .salom48 {
+     margin: 0;
+     font-size: 40px;
+     font-weight: 800;
+     color: black;
+ }
+
+ .salom49 {
+     font-size: 40px;
+     color: blue;
+ }
+
+ .salom50 {
+     margin: 0;
+     font-size: 12px;
+     color: black;
+ }
+
+ .salom51 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+     padding: 20px 0 80px;
+ }
+
+ .salom52 {
+     display: flex;
+     align-items: flex-end;
+     justify-content: space-between;
+     margin-bottom: 40px;
+ }
+
+ .salom53 {
+     min-width: 0;
+ }
+
+ .salom54 {
+     margin: 0 0 14px;
+     font-size: 40px;
+     font-weight: 800;
+     color: black;
+ }
+
+ .salom55 {
+     margin: 0;
+     font-size: 12px;
+     color: black;
+ }
+
+ .salom56 {
+     display: flex;
+     gap: 6px;
+ }
+
+ .salom57 {
+     width: 46px;
+     height: 36px;
+     border: 0;
+     background: black;
+     color: white;
+     font-size: 16px;
+     cursor: pointer;
+ }
+
+ .salom58 {
+     width: 46px;
+     height: 36px;
+     border: 0;
+     background: black;
+     color: white;
+     font-size: 16px;
+     cursor: pointer;
+ }
+
+ .salom59 {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 30px;
+ }
+
+ .salom60 {
+     min-width: 0;
+ }
+
+ .salom61 {
+     height: 290px;
+     margin-bottom: 22px;
+     background: url("./video.png") center / cover no-repeat;
+ }
+
+ .salom62 {
+     margin: 0 0 8px;
+     font-size: 16px;
+     font-weight: 700;
+     color: black;
+ }
+
+ .salom63 {
+     margin: 0;
+     font-size: 12px;
+     color: grey;
+ }
+
+ .salom64 {
+     min-width: 0;
+ }
+
+ .salom65 {
+     height: 290px;
+     margin-bottom: 22px;
+     background: url("./video\ \(1\).png") center / cover no-repeat;
+ }
+
+ .salom66 {
+     margin: 0 0 8px;
+     font-size: 16px;
+     font-weight: 700;
+     color: blue;
+ }
+
+ .salom67 {
+     margin: 0;
+     font-size: 12px;
+     color: grey;
+ }
+
+ .salom68 {
+     padding: 60px 0 70px;
+     background: grey;
+ }
+
+ .salom69 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+ }
+
+ .salom70 {
+     margin: 0;
+     font-size: 42px;
+     font-weight: 800;
+     color: black;
+ }
+
+ .salom71 {
+     display: grid;
+     grid-template-columns: repeat(6, 1fr);
+     gap: 20px;
+     margin-top: 60px;
+ }
+
+ .salom72 {
+     height: 36px;
+
+ }
+
+ .salom73 {
+     height: 36px;
+ }
+
+ .salom74 {
+     height: 36px;
+ }
+
+ .salom75 {
+     height: 36px;
+ }
+
+ .salom76 {
+     height: 36px;
+ }
+
+ .salom77 {
+     height: 36px;
+ }
+
+ .salom78 {
+     padding: 55px 0 60px;
+     background: black;
+ }
+
+ .salom79 {
+     width: 1040px;
+     max-width: 92%;
+     margin: 0 auto;
+ }
+
+ .salom80 {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding-bottom: 38px;
+     border-bottom: 1px solid grey;
+ }
+
+ .salom81 {
+     min-width: 0;
+ }
+
+ .salom82 {
+     margin: 0 0 8px;
+     font-size: 17px;
+     color: grey;
+ }
+
+ .salom83 {
+     margin: 0;
+     font-size: 46px;
+     font-weight: 800;
+     color: white;
+ }
+
+ .salom84 {
+     padding: 18px 36px;
+     border: 1px solid grey;
+     background: transparent;
+     color: white;
+     font-size: 14px;
+     font-weight: 600;
+     cursor: pointer;
+ }
+
+ .salom85 {
+     display: grid;
+     grid-template-columns: 1.6fr 1fr 1.3fr 1.2fr;
+     gap: 30px;
+     margin-top: 45px;
+ }
+
+ .salom86 {
+     min-width: 0;
+ }
+
+ .salom87 {
+     margin: 0 0 32px;
+     font-size: 14px;
+     font-weight: 700;
+     color: blue;
+ }
+
+ .salom88 {
+     margin: 0 0 32px;
+     font-size: 14px;
+     line-height: 1.6;
+     color: white;
+ }
+
+ .salom89 {
+     margin: 0;
+     font-size: 14px;
+     color: grey;
+     text-decoration: underline;
+ }
+
+ .salom90 {
+     min-width: 0;
+ }
+
+ .salom91 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: grey;
+ }
+
+ .salom92 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom93 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom94 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom95 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom96 {
+     min-width: 0;
+ }
+
+ .salom97 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom98 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom99 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom100 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom101 {
+     min-width: 0;
+ }
+
+ .salom102 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom103 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom104 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ .salom105 {
+     margin: 0 0 22px;
+     font-size: 14px;
+     font-weight: 700;
+     color: white;
+     cursor: pointer;
+ }
+
+ @media (max-width: 500px) {
+     
+
+     .salom1 {
+         display: none;
+     }
+
+     .salom13 {
+         flex-direction: row;
+         align-items: center;
+         justify-content: space-between;
+         padding: 14px 0;
+     }
+
+     .salom14 {
+         width: 150px;
+         height: 38px;
+     }
+
+     .salom15 {
+         display: none;
+     }
+
+     .salom20 {
+         padding: 24px 0 36px;
+     }
+
+     .salom21 {
+         margin-bottom: 18px;
+         font-size: 26px;
+         line-height: 1.15;
+     }
+
+     .salom22 {
+         margin-bottom: 26px;
+         font-size: 12px;
+     }
+
+     .salom23 {
+         height: 200px;
+         margin-bottom: 18px;
+     }
+
+     .salom24 {
+         font-size: 14px;
+     }
+
+     .salom25 {
+         font-size: 11px;
+     }
+
+     .salom26 {
+         padding: 36px 0 40px;
+     }
+
+     .salom28 {
+         margin-bottom: 26px;
+         font-size: 24px;
+     }
+
+     .salom29 {
+         grid-template-columns: 1fr;
+         gap: 26px;
+     }
+
+     .salom31 {
+         font-size: 32px;
+     }
+
+     .salom32 {
+         font-size: 14px;
+     }
+
+     .salom35 {
+         font-size: 32px;
+     }
+
+     .salom36 {
+         font-size: 14px;
+     }
+
+     .salom39 {
+         font-size: 32px;
+     }
+
+     .salom40 {
+         font-size: 14px;
+     }
+
+     .salom43 {
+         font-size: 32px;
+     }
+
+     .salom44 {
+         font-size: 14px;
+     }
+
+     .salom46 {
+         padding: 36px 0 10px;
+     }
+
+     .salom47 {
+         flex-direction: column;
+         align-items: flex-start;
+         gap: 10px;
+     }
+
+     .salom48 {
+         font-size: 22px;
+     }
+
+     .salom49 {
+         align-self: flex-end;
+         font-size: 26px;
+     }
+
+     .salom50 {
+         font-size: 12px;
+     }
+
+     .salom51 {
+         padding: 20px 0 40px;
+     }
+
+     .salom52 {
+         margin-bottom: 20px;
+     }
+
+     .salom54 {
+         font-size: 24px;
+     }
+
+     .salom56 {
+         display: none;
+     }
+
+     .salom59 {
+         grid-template-columns: 1fr;
+     }
+
+     .salom61 {
+         height: 200px;
+     }
+
+     .salom64 {
+         display: none;
+     }
+
+     .salom68 {
+         padding: 30px 0 36px;
+     }
+
+     .salom70 {
+         font-size: 24px;
+     }
+
+     .salom71 {
+         grid-template-columns: 1fr 1fr;
+         gap: 26px 20px;
+         margin-top: 26px;
+     }
+
+     .salom78 {
+         padding: 30px 0 36px;
+     }
+
+     .salom80 {
+         flex-direction: column;
+         align-items: flex-start;
+         gap: 18px;
+         padding-bottom: 24px;
+     }
+
+     .salom82 {
+         font-size: 12px;
+     }
+
+     .salom83 {
+         font-size: 26px;
+     }
+
+     .salom84 {
+         padding: 12px 22px;
+         font-size: 11px;
+     }
+
+     .salom85 {
+         display: flex;
+         flex-direction: column;
+         gap: 0;
+         margin-top: 24px;
+     }
+
+     .salom86 {
+         display: contents;
+     }
+
+     .salom87 {
+         order: 1;
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom88 {
+         order: 2;
+         margin-bottom: 22px;
+         font-size: 11px;
+     }
+
+     .salom89 {
+         order: 4;
+         margin: 10px 0 0;
+         font-size: 11px;
+     }
+
+     .salom90 {
+         order: 3;
+     }
+
+     .salom91 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom92 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom93 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom94 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom95 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom96 {
+         order: 3;
+     }
+
+     .salom97 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom98 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom99 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom100 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom101 {
+         order: 3;
+     }
+
+     .salom102 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom103 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom104 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom105 {
+         margin-bottom: 16px;
+         font-size: 12px;
+     }
+
+     .salom106 {
+         display: flex;
+         align-items: center;
+         gap: 18px;
+     }
+
+ }
